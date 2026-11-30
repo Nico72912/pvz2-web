@@ -1,0 +1,1 @@
+import{o as e}from"./i18n-BnsAzDgR.js";import{f as t}from"./theme-C0Frt47d.js";import{renderHpSettings as n,t as r}from"./tab-settings-Batj4SV9.js";function i(){return{render(i){let a=document.createElement(`div`);n(a),i.appendChild(t(e(`settings.hpOverlay`),[a])),r(i)}}}export{i as createToolsTab};

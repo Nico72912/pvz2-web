@@ -1,0 +1,1 @@
+import{f as e}from"./cloud-json-CLQ3rLE_.js";import"./cloud-selection-j1aA0kQJ.js";import"./game-jApQwukZ.js";import"./cloud-environment-B0tUc05I.js";var t;async function n(n,r=e){t&&=(await r(`cloud_startup_result`,{token:t,success:n}),null)}export{n as reportCloudStartup};
