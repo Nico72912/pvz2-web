@@ -1,6 +1,6 @@
 <!DOCTYPE html><html><head>
   <meta charset="utf-8">
-  <base href="https://jsdelivr.net">
+  <base href="https://cdn.jsdelivr.net/gh/Nico72912/pvz2-web@main/">
   <title>Cocos Creator | PvZ2_Gardendless</title>
   <meta name="viewport" content="width=device-width,user-scalable=no,initial-scale=1,minimum-scale=1,maximum-scale=1,minimal-ui=true">
   <link rel="stylesheet" type="text/css" href="style.css">
@@ -17,4 +17,9 @@
   <script src="src/polyfills.bundle.js" charset="utf-8"></script>
   <script src="src/system.bundle.js" charset="utf-8"></script>
   <script src="src/import-map.json" type="systemjs-importmap" charset="utf-8"></script>
+  <script>
+    window.addEventListener("load", function () {
+      if (window.System) System.import("index.js").catch(function (e) { console.error(e); });
+    });
+  </script>
 </body></html>
